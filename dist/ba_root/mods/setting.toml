@@ -11,7 +11,7 @@
 # General & Server Settings
 # -----------------------------------------------------------------------------
 # Public display name of the server shown in the lobby and server list.
-host_name = " BCSv2 "
+host_name = " Raand "
 
 # When enabled, only accounts in whitelist can join the server.
 whitelist = false
@@ -169,7 +169,7 @@ fireflies_random_color = false
 # -----------------------------------------------------------------------------
 # Web dashboard connection and server password credentials.
 [ballistica_web]
-enable = true
+enable = false
 server_password = "my_secerT_password_very_hard"
 discord_link = "https://discord.gg/ucyaesh"
 
@@ -283,7 +283,7 @@ enable = false
 # Default player spawn equipment (boxing gloves, shields, bomb count).
 [player_mod]
 default_bomb = "normal"
-default_bomb_count = 1
+default_bomb_count = 2
 default_boxing_gloves = true
 default_shield = false
 
@@ -313,16 +313,16 @@ msg = [
 # -----------------------------------------------------------------------------
 # Server information displayed in host DocUI, help pages, and links.
 [server_info]
-owner = "BCS Owner"
+owner = "Uchiha Amaan"
 admins = "Admin Team"
-credits = "BombSquad Community Server (BCSv2)"
+credits = "BombSquad Community Server"
 custom_text = "Welcome to our BombSquad server! Type 'end' to vote to skip maps, or use /hud to customize your view."
-discord_link = "https://discord.gg/ucyaesh"
+discord_link = "https://discord.gg/criminal786"
 
 # -----------------------------------------------------------------------------
 # Watermarks and center highlight broadcast messages displayed on map.
 [text_on_map]
-bottom_left_watermark = "Owner : <owner-name> \nEditor : <bablu>\nScripts : BCS1.8.0"
+bottom_left_watermark = "Owner : <owner-name> \nEditor : <AMAAN>\nScripts : 1.0.0"
 top_watermark = "Welcome to server \nIP @IP PORT @PORT"
 
 [text_on_map.center_highlights]
