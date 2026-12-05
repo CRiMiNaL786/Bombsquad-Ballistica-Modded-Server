@@ -1,6 +1,6 @@
 {
     "admins": [
-        "a-YOUR-ID-HERE",
+        "a-14573799",
         "a-ANOTHER-ID-HERE"
     ],
     "allow_punch_grab": false,
@@ -18,7 +18,7 @@
     "log_levels": null,
     "max_party_size": 6,
     "party_is_public": true,
-    "party_name": "BombSquad Community Server 1.8",
+    "party_name": "Amaan Test",
     "password": null,
     "player_rejoin_cooldown": 10,
     "playlist_code": 622903,
@@ -31,7 +31,7 @@
     "session_max_players_override": 8,
     "session_type": "teams",
     "show_tutorial": false,
-    "stats_url": "https://discord.gg/ucyaesh",
+    "stats_url": "https://discord.gg/criminal786",
     "stress_test_players": null,
     "team_colors": [
         [
